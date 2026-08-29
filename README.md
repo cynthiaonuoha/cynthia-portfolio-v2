@@ -2,7 +2,7 @@
 
 Personal developer portfolio for Cynthia Onuoha, a Backend Engineer building REST APIs in C#/.NET on PostgreSQL, wired to React interfaces. Terminal-inspired design with sections for About, Skills, Experience, and Projects, plus a downloadable resume.
 
-**Live site:** _add your Vercel URL here once deployed_
+**Live site:** https://cynthia-portfolio-v2.vercel.app/
 
 ## Tech Stack
 
