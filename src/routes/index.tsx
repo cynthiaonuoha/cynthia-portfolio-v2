@@ -12,7 +12,7 @@ import {
 } from "@/components/portfolio/Sections";
 import { profile } from "@/data/portfolio";
 
-const siteUrl = "https://cynthiaonuohaportfolio.lovable.app/";
+const siteUrl = "https://www.cynthiaonuoha.com/";
 const title = "Cynthia Onuoha · Full-Stack Developer (C#, .NET, React)";
 const description =
   "Portfolio of Cynthia Onuoha, a full-stack developer in Abuja, Nigeria building REST APIs in C# with PostgreSQL and React interfaces. Experience, projects, and downloadable resume.";
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/")({
           jobTitle: profile.role,
           email: `mailto:${profile.email}`,
           image: profile.avatar,
-          url: profile.github,
+          url: siteUrl,
           sameAs: [profile.github, profile.linkedin],
           address: { "@type": "PostalAddress", addressLocality: "Abuja", addressCountry: "NG" },
           alumniOf: { "@type": "CollegeOrUniversity", name: "Covenant University" },
